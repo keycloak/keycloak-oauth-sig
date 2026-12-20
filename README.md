@@ -149,8 +149,8 @@ FAPI related accomplishments by FAPI-SIG and OAuth SIG, other contributors and k
 ### Automated Conformance Test Run Environment by this kc-fapi-sig repository
 
 The current environment uses the following software version.
-- Keycloak 26.8.2
-- Conformance-suite version : release-v5.3.4
+- Keycloak 26.8.3
+- Conformance-suite version : release-v5.3.5
 
 #### FAPI 1.0 Advanced (Final)​
   - Client Authentication Method : MTLS, private_key_jwt​
@@ -525,6 +525,7 @@ We tagged the environment for every keycloak verion:
 |kc-26.8.0|26.8.0|release-v5.1.45|
 |kc-26.8.1|26.8.1|release-v5.3.4|
 |kc-26.8.2|26.8.2|release-v5.3.4|
+|kc-26.8.3|26.8.3|release-v5.3.5|
 
 |Keycloak version|FAPI 1.0 Advanced|FAPI-CIBA|Open Banking Brasil FAPI 1.0 (\*1,\*2),\*15|Open Finance Brasil FAPI 1.0 (\*3)|Australia Consumer Data Right (CDR) (\*8)|UK Open Banking|OpenID Connect OP (\*4)|OpenID Connect OP for Logout Profile|FAPI 2.0 Security Profile Implementer’s Draft (\*6,\*14)|FAPI 2.0 Message Signing Implementer’s Draft (\*6,\*14)|FAPI 2.0 Security Profile (\*9)|FAPI 2.0 Message Signing (\*9)|
 |-|-|-|-|-|-|-|-|-|-|-|-|-|
@@ -703,6 +704,7 @@ Since 26.8.0, we only run the following conformance tests:
 |26.8.0|x|x|x|x|x|x|x|(\*17)|
 |26.8.1|x|x|x|x|x|x|x|-|
 |26.8.2|x|x|x|x|x|x|x|-|
+|26.8.3|x|x|x|x|x|x|x|-|
 
 \*17 : `present-revoked-credential` test fails because Keycloak doesn't fetch token status lists. [ISSUE-50665](https://github.com/keycloak/keycloak/issues/50665)
 
